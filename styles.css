@@ -875,3 +875,18 @@ a:hover { color: var(--t-link-hover); }
   margin-bottom: 1.25rem;
 }
 @media (max-width: 640px) { .nrf-logo { width: 150px; } }
+
+/* ---------- NRF typography ----------
+   nrfbigshow.nrf.com sets body copy in Poppins (Google Fonts). Its headings
+   use "all-round-gothic", an Adobe Fonts face served from NRF's own kit —
+   not licensed to us, so Poppins carries the headings too. */
+:root {
+  --font-display: 'Poppins', system-ui, sans-serif;
+  --font-ui:      'Poppins', system-ui, sans-serif;
+  --font-body:    'Poppins', system-ui, sans-serif;
+  --font-mono:    'Poppins', system-ui, sans-serif;
+}
+h1, h2, .section__head h2, .band h2 { font-weight: 700; letter-spacing: -.025em; }
+h3 { font-weight: 600; }
+.eyebrow, .stat__label, .shot figcaption, .shot--stat span, .tag, .cd-strip__label, .booknow__meta { font-weight: 600; letter-spacing: .08em; }
+.stat__num, .shot--stat b, .cd-num { font-weight: 700; letter-spacing: -.02em; }
